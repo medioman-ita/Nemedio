@@ -19,6 +19,8 @@
 
 **Nemedio** è una chat **P2P** gratuita: collega direttamente i dispositivi tra loro, senza un server centrale che raccolga le conversazioni. Messaggi, file e chiamate hanno la **crittografia end-to-end**. Non servono numero di telefono, email o registrazione: ci si collega con un codice QR.
 
+> **Perché «Nemedio»?** Il nome è la crasi di due parole latine, *nemo* («nessuno») e *medio* («in mezzo»): letteralmente **«nessuno in mezzo»**. È l'idea dell'app: tra te e chi ti scrive non c'è nessuno che possa leggere.
+
 ### Scarica
 | File | Dispositivo |
 |---|---|
@@ -63,6 +65,8 @@ La ricerca delle GIF usa GIPHY e Tenor, che ricevono le parole cercate.
 ## 🇬🇧 English
 
 **Nemedio** is a free **P2P** chat: it connects devices directly to each other, with no central server collecting conversations. Messages, files and calls are **end-to-end encrypted**. No phone number, email or sign-up: you connect with a QR code.
+
+> **Why “Nemedio”?** The name blends two Latin words, *nemo* (“nobody”) and *medio* (“in the middle”): literally **“nobody in the middle”**. That is the idea behind the app: between you and the person you write to, there is nobody who can read.
 
 ### Download
 | File | Device |
