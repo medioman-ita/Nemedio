@@ -35,6 +35,7 @@
 - Risposte, reazioni, modifica, messaggi fissati, programmati o senza suono
 - **Chiamate e videochiamate** dirette, fino al Full HD se dispositivi e rete lo permettono
 - **Gruppi** fino a 20 persone, anche con invito tramite QR o codice
+- **Inviti**: mandi il link dell'app e il tuo codice in un solo messaggio, e chi lo incolla è subito tra i tuoi contatti
 
 **Riservatezza**
 - Nessuna pubblicità e nessun tracciante
@@ -48,7 +49,7 @@
 
 **Aspetto**
 - Temi chiari e scuri, colori personalizzabili e sfondi con i monumenti di tutte le regioni d'Italia, oppure una tua foto
-- **12 lingue**: italiano, inglese, tedesco, francese, spagnolo, portoghese, russo, cinese, hindi, bengalese, arabo e indonesiano
+- **13 lingue**: italiano, inglese, tedesco, francese, spagnolo, portoghese, russo, cinese, giapponese, hindi, bengalese, arabo e indonesiano
 
 ### Come viaggiano i messaggi
 I dispositivi si collegano direttamente ogni volta che la rete lo permette. Per trovarsi da reti diverse usano alcuni server pubblici, che vedono l'indirizzo IP ma non il contenuto. Se il collegamento diretto è bloccato, o l'altro dispositivo è spento, i messaggi passano da quei server **sempre cifrati** e solo finché non vengono consegnati. Questa consegna si può disattivare nelle Impostazioni.
@@ -56,8 +57,8 @@ I dispositivi si collegano direttamente ogni volta che la rete lo permette. Per 
 La ricerca delle GIF usa GIPHY e Tenor, che ricevono le parole cercate.
 
 ### Installazione e aggiornamenti
-- **Android**: apri il file APK e consenti l'installazione. Per aggiornare, installa il nuovo APK sopra quello vecchio: le chat restano.
-- **Windows e Linux**: l'app può cercare da sola le nuove versioni e installa solo file firmati dallo sviluppatore.
+- **Android**: apri il file APK e consenti l'installazione.
+- **Aggiornamenti**: su Android, Windows e Linux l'app cerca da sola le nuove versioni in questa pagina e, se confermi, le scarica. Installa solo file firmati dallo sviluppatore e le chat restano.
 - Usa la stessa versione su tutti i dispositivi.
 
 ---
@@ -82,6 +83,7 @@ La ricerca delle GIF usa GIPHY e Tenor, che ricevono le parole cercate.
 - Replies, reactions, editing, pinned, scheduled or silent messages
 - Direct **calls and video calls**, up to Full HD when devices and network allow it
 - **Groups** of up to 20 people, with QR or code invitations too
+- **Invitations**: send the app link and your code in one message, and whoever pastes it is added to your contacts right away
 
 **Privacy**
 - No ads and no trackers
@@ -95,7 +97,7 @@ La ricerca delle GIF usa GIPHY e Tenor, che ricevono le parole cercate.
 
 **Look**
 - Light and dark themes, custom colours and wallpapers with landmarks from every Italian region, or your own photo
-- **12 languages**: Italian, English, German, French, Spanish, Portuguese, Russian, Chinese, Hindi, Bengali, Arabic and Indonesian
+- **13 languages**: Italian, English, German, French, Spanish, Portuguese, Russian, Chinese, Japanese, Hindi, Bengali, Arabic and Indonesian
 
 ### How messages travel
 Devices connect directly whenever the network allows it. To find each other across different networks they use a few public servers, which see the IP address but not the content. If the direct connection is blocked, or the other device is off, messages pass through those servers, **always encrypted** and only until they are delivered. This delivery can be turned off in Settings.
@@ -103,8 +105,8 @@ Devices connect directly whenever the network allows it. To find each other acro
 GIF search uses GIPHY and Tenor, which receive the words you search for.
 
 ### Installing and updating
-- **Android**: open the APK file and allow the installation. To update, install the new APK over the old one: your chats stay.
-- **Windows and Linux**: the app can look for new versions by itself and installs only files signed by the developer.
+- **Android**: open the APK file and allow the installation.
+- **Updates**: on Android, Windows and Linux the app looks for new versions on this page by itself and downloads them if you confirm. It installs only files signed by the developer, and your chats stay.
 - Use the same version on all your devices.
 
 ---
